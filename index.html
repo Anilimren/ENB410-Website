@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage Inventory</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: green;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .item-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .item-image {
+            width: 100%;
+            height: 200px;
+            background: #e9ecef;
+        }
+
+        .item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .item-content {
+            padding: 15px;
+        }
+
+        .item-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .item-list {
+            list-style: none;
+        }
+
+        .item-list li {
+            padding: 5px 0;
+            padding-left: 15px;
+            position: relative;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .item-list li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Storage Inventory</h1>
+            <p class="subtitle">Lab Equipment & Tools</p>
+        </header>
+
+        <div class="items-grid">
+            
+            <!-- Item 1 -->
+            <div class="item-card">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/400x200/4a90e2/ffffff?text=Drawer+1" alt="Drawer 1">
+                </div>
+                <div class="item-content">
+                    <h3 class="item-title">Top Drawer</h3>
+                    <ul class="item-list">
+                        <li>Screwdrivers</li>
+                        <li>Hex keys</li>
+                        <li>Pliers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="item-card">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/400x200/7b68ee/ffffff?text=Drawer+2" alt="Drawer 2">
+                </div>
+                <div class="item-content">
+                    <h3 class="item-title">Middle Drawer</h3>
+                    <ul class="item-list">
+                        <li>Drill bits</li>
+                        <li>Silver epoxy</li>
+                        <li>Mixing tools</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="item-card">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/400x200/50c878/ffffff?text=Shelf+1" alt="Shelf 1">
+                </div>
+                <div class="item-content">
+                    <h3 class="item-title">Top Shelf</h3>
+                    <ul class="item-list">
+                        <li>Soldering iron</li>
+                        <li>Solder wire</li>
+                        <li>Flux</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="item-card">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/400x200/ff6b6b/ffffff?text=Shelf+2" alt="Shelf 2">
+                </div>
+                <div class="item-content">
+                    <h3 class="item-title">Middle Shelf</h3>
+                    <ul class="item-list">
+                        <li>Multimeter</li>
+                        <li>Power supply</li>
+                        <li>Oscilloscope</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="item-card">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/400x200/ffa500/ffffff?text=Shelf+3" alt="Shelf 3">
+                </div>
+                <div class="item-content">
+                    <h3 class="item-title">Bottom Shelf</h3>
+                    <ul class="item-list">
+                        <li>Resistors</li>
+                        <li>Capacitors</li>
+                        <li>LEDs</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
